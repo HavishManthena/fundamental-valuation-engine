@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "fundamental-valuation-engine",
+  "module": "valuation",
+  "version": "0.1.0",
+  "purpose": "Translate operational forecasts and capital structure assumptions into transparent enterprise and equity valuations.",
+  "capabilities": [
+    "FCFF from revenue, operating margins and reinvestment",
+    "Tax-adjusted WACC",
+    "Gordon terminal value and net-debt equity bridge",
+    "Discount-rate / growth sensitivity and reverse DCF",
+    "Enterprise multiples and ROIC"
+  ],
+  "demo": "python demo.py",
+  "test": "python -m unittest discover -s tests -v",
+  "research": "docs/RESEARCH.md",
+  "input_schema": null,
+  "data_status": "synthetic or hypothetical demo; no verified live data",
+  "live_execution": false,
+  "known_limitations": "See docs/RESEARCH.md"
+}

@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fundamental-valuation-engine"
+version = "0.1.0"
+description = "Translate operational forecasts and capital structure assumptions into transparent enterprise and equity valuations."
+requires-python = ">=3.11"
+dependencies = ["numpy==2.3.5", "scipy==1.17.0"]
+
+[tool.setuptools]
+py-modules = ["valuation"]

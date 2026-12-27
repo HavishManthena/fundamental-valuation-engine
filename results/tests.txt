@@ -1,0 +1,13 @@
+unittest.case.FunctionTestCase (test_fcff) ... ok
+unittest.case.FunctionTestCase (test_forecast) ... ok
+unittest.case.FunctionTestCase (test_invalid) ... ok
+unittest.case.FunctionTestCase (test_net_debt_bridge) ... ok
+unittest.case.FunctionTestCase (test_perpetuity) ... ok
+unittest.case.FunctionTestCase (test_reverse) ... ok
+unittest.case.FunctionTestCase (test_sensitivity) ... ok
+unittest.case.FunctionTestCase (test_wacc) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
