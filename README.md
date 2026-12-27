@@ -14,6 +14,14 @@ Part of a collection of independent quantitative finance research tools that can
 - Discount-rate / growth sensitivity and reverse DCF
 - Enterprise multiples and ROIC
 
+## Experiment snapshot
+
+![DCF sensitivity to WACC and terminal growth](results/figure.png)
+
+Illustrative company valuation across specified discount and growth rates. Wide variation is assumption sensitivity, not a price target.
+
+Rebuild the visualization with `python -m pip install -r requirements-plot.txt` followed by `python plot_results.py`.
+
 ## Run locally
 
 ```bash
